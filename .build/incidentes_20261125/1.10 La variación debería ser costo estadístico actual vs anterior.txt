@@ -1,0 +1,133 @@
+25/11/26, 17:09 Bandeja de entrada: Yahirys Moreno - Outlook
+Outlook
+RE: Listas de Precios
+DesdeEduardo Ettlin <eettlin@diarco.com.ar>
+Fecha Jue 19/11/2026 14:59
+Para Sebastián Basconcelo <sbasconcelo@diarco.com.ar>; Yahirys Moreno <ymoreno@grupogoldfarb.com.ar>
+CC Matias Ochoa <matias.ochoa@zeetrex.com>; Matias Ochoa <mochoa@diarco.com.ar>
+OK Sebastián,
+Hoy a la noche lo corregimos y mañana lo vas a ver andando.
+Saludos
+EWE
+De: Sebastián Basconcelo <sbasconcelo@diarco.com.ar>
+Enviado: jueves, 19 de noviembre de 2026 12:21
+Para: Eduardo Ettlin <eettlin@diarco.com.ar>; Yahirys Moreno <ymoreno@grupogoldfarb.com.ar>
+Cc: Matias Ochoa <matias.ochoa@zeetrex.com>; Matias Ochoa <mochoa@diarco.com.ar>
+Asunto: RE: Listas de Precios
+La variación debería ser costo estadístico actual vs anterior
+Sebastián Basconcelo
+Departamento de Compras
+ 11 5082 8000 int.104
+www.diarco.com.ar
+ESTE DOCUMENTO CONTIENE INFORMACION CONFIDENCIAL DE PROPIEDAD DE AUTOSERVICIO MAYORISTA DIARCO S.A. Y NO DEBE SER UTILIZADA O
+DIVULGADA A NINGUNA OTRA PERSONA MAS QUE AL RECEPTOR DE ESTE E-MAIL, Y SOLAMENTE POR EL PROPOSITO DETERMINADO. SI USTED HA RECIBIDO
+ESTE MAIL POR ERROR, POR FAVOR COMUNIQUELO INMEDIATAMENTE A LA EMPRESA Y TENGA LA AMABILIDAD DE DESTRUIRLO
+De: Eduardo Ettlin <eettlin@diarco.com.ar>
+Enviado el: jueves, 19 de noviembre de 2026 10:57
+Para: Sebastián Basconcelo <sbasconcelo@diarco.com.ar>; Yahirys Moreno <ymoreno@grupogoldfarb.com.ar>
+CC: Matias Ochoa <matias.ochoa@zeetrex.com>; Matias Ochoa <mochoa@diarco.com.ar>
+Asunto: RE: Listas de Precios
+Seba:
+Tenes razón, la variación que estamos viendo en la grilla es a nivel Neto Orden de Compra y no respecto a Neto Comercial o Estadístico como lo llaman.
+Queres que lo agreguemos como una columna mas, o como variación queres ver la suma de las 2 variaciones juntas ?
+Avisame y lo ajustamos.
+Saludos
+EWE
+De: Sebastián Basconcelo <sbasconcelo@diarco.com.ar>
+Enviado: jueves, 19 de noviembre de 2026 10:10
+Para: Eduardo Ettlin <eettlin@diarco.com.ar>; Yahirys Moreno <ymoreno@grupogoldfarb.com.ar>
+Cc: Matias Ochoa <matias.ochoa@zeetrex.com>; Matias Ochoa <mochoa@diarco.com.ar>
+Asunto: RE: Listas de Precios
+En la versión 5 agregue un 10% por FP a ese producto, pero también le agregue un 10% por MP a todos los productos. El 10% por MP no
+informa variación. Si comparas las versiones vas a ver que el costo estadístico cambió, pero no informa variación.
+Sebastián Basconcelo
+Departamento de Compras
+ 11 5082 8000 int.104
+www.diarco.com.ar
+ESTE DOCUMENTO CONTIENE INFORMACION CONFIDENCIAL DE PROPIEDAD DE AUTOSERVICIO MAYORISTA DIARCO S.A. Y NO DEBE SER UTILIZADA O
+DIVULGADA A NINGUNA OTRA PERSONA MAS QUE AL RECEPTOR DE ESTE E-MAIL, Y SOLAMENTE POR EL PROPOSITO DETERMINADO. SI USTED HA RECIBIDO
+ESTE MAIL POR ERROR, POR FAVOR COMUNIQUELO INMEDIATAMENTE A LA EMPRESA Y TENGA LA AMABILIDAD DE DESTRUIRLO
+De: Eduardo Ettlin <eettlin@diarco.com.ar>
+Enviado el: jueves, 19 de noviembre de 2026 10:03
+https://outlook.cloud.microsoft/mail/id/AAQkAGZjMmE3NzM3LTY5MTItNDI3Yi1hODNiLWFhZDc4MGQxMWZiYQAQAHyJlnb6PksshKeCs5rTAG… 1/5
+
+[PAGE]
+
+25/11/26, 17:09 Bandeja de entrada: Yahirys Moreno - Outlook
+Para: Sebastián Basconcelo <sbasconcelo@diarco.com.ar>; Yahirys Moreno <ymoreno@grupogoldfarb.com.ar>
+CC: Matias Ochoa <matias.ochoa@zeetrex.com>; Matias Ochoa <mochoa@diarco.com.ar>
+Asunto: RE: Listas de Precios
+Hola Sebas:
+Estoy viendo la lista que mandaste
+El articulo 4000 cambió en la lista. y puedo ver la variación.
+No se si esa captura de pantalla es antes de guardar el cambio, o en el proceso que la estabas cargando. La variación se muestra y se actualiza la grilla
+agregándole la columna del 3er descuento cuando se actualiza.
+El analisis completo de la variación se hace cuando esta cargada y guardada. (aunque sea sin aprobar).
+Podes revisar el resto de los registros ordenando por el campo variación, te muestra los que cambiaron
+Por favor consultalo de nuevo a ver como lo ves.
+Saludos
+EWE
+De: Sebastián Basconcelo <sbasconcelo@diarco.com.ar>
+Enviado: Miércoles, 18 de Noviembre de 2026 17:49
+Para: Eduardo Ettlin <eettlin@diarco.com.ar>; Yahirys Moreno <ymoreno@grupogoldfarb.com.ar>
+CC: Matias Ochoa <matias.ochoa@zeetrex.com>; Matias Ochoa <mochoa@diarco.com.ar>
+Asunto: RE: Listas de Precios
+Hola Eduardo
+Ok. Gracias por la explicación.
+Ahí cree una nueva versión, como me decis, y tampoco me muestra variación. Hay algún otro paso mas que me este faltando? La valide, la aprobé y
+publique y tampoco me muestra variación
+https://outlook.cloud.microsoft/mail/id/AAQkAGZjMmE3NzM3LTY5MTItNDI3Yi1hODNiLWFhZDc4MGQxMWZiYQAQAHyJlnb6PksshKeCs5rTAG… 2/5
+
+[PAGE]
+
+25/11/26, 17:09 Bandeja de entrada: Yahirys Moreno - Outlook
+Sebastián Basconcelo
+Departamento de Compras
+ 11 5082 8000 int.104
+www.diarco.com.ar
+ESTE DOCUMENTO CONTIENE INFORMACION CONFIDENCIAL DE PROPIEDAD DE AUTOSERVICIO MAYORISTA DIARCO S.A. Y NO DEBE SER UTILIZADA O
+DIVULGADA A NINGUNA OTRA PERSONA MAS QUE AL RECEPTOR DE ESTE E-MAIL, Y SOLAMENTE POR EL PROPOSITO DETERMINADO. SI USTED HA RECIBIDO
+ESTE MAIL POR ERROR, POR FAVOR COMUNIQUELO INMEDIATAMENTE A LA EMPRESA Y TENGA LA AMABILIDAD DE DESTRUIRLO
+De: Eduardo Ettlin <eettlin@diarco.com.ar>
+Enviado el: miércoles, 18 de noviembre de 2026 16:42
+Para: Yahirys Moreno <ymoreno@grupogoldfarb.com.ar>; Sebastián Basconcelo <sbasconcelo@diarco.com.ar>
+CC: Matias Ochoa <matias.ochoa@zeetrex.com>; Matias Ochoa <mochoa@diarco.com.ar>
+Asunto: RE: Listas de Precios
+Hola Sebastián,
+El problema es que no cargó la LISTA como una nueva VERSIÖN de la lista, sino que cargó dos listas SEPARADAS.
+La idea es que las listas evolucionen y se use el botón
+Separar diferentes listas de precios puede ser interesante si vos manejas parte de un proveedor y otro comprador otra parte, entonces si las separamos en
+varias listas.
+O en el caso de que la lista aplique para diferentes grupos de sucursales.
+Eso lo explicamos en el curso pero es dificil al principio.
+https://outlook.cloud.microsoft/mail/id/AAQkAGZjMmE3NzM3LTY5MTItNDI3Yi1hODNiLWFhZDc4MGQxMWZiYQAQAHyJlnb6PksshKeCs5rTAG… 3/5
+
+[PAGE]
+
+25/11/26, 17:09 Bandeja de entrada: Yahirys Moreno - Outlook
+Saludos
+EDUARDO
+De: Yahirys Moreno <ymoreno@grupogoldfarb.com.ar>
+Enviado: Miércoles, 18 de Noviembre de 2026 15:10
+Para: Eduardo Ettlin <eettlin@diarco.com.ar>
+Asunto: RV: Listas de Precios
+Hola Eduardo, te comparto la observación de Sebastian
+De: Sebastián Basconcelo <sbasconcelo@diarco.com.ar>
+Enviado: miércoles, 18 de noviembre de 2026 14:56
+Para: Yahirys Moreno <ymoreno@grupogoldfarb.com.ar>
+Asunto: Listas de Precios
+Yahirys, como vimos en mi oficina, cargue dos listas de precios con distintos impuestos, lo que hace que el costo estadístico varíe, pero el sistema no me
+muestra variación.
+https://outlook.cloud.microsoft/mail/id/AAQkAGZjMmE3NzM3LTY5MTItNDI3Yi1hODNiLWFhZDc4MGQxMWZiYQAQAHyJlnb6PksshKeCs5rTAG… 4/5
+
+[PAGE]
+
+25/11/26, 17:09 Bandeja de entrada: Yahirys Moreno - Outlook
+Sebastián Basconcelo
+Departamento de Compras
+ 11 5082 8000 int.104
+www.diarco.com.ar
+ESTE DOCUMENTO CONTIENE INFORMACION CONFIDENCIAL DE PROPIEDAD DE AUTOSERVICIO MAYORISTA DIARCO S.A. Y NO DEBE SER UTILIZADA O
+DIVULGADA A NINGUNA OTRA PERSONA MAS QUE AL RECEPTOR DE ESTE E-MAIL, Y SOLAMENTE POR EL PROPOSITO DETERMINADO. SI USTED HA RECIBIDO
+ESTE MAIL POR ERROR, POR FAVOR COMUNIQUELO INMEDIATAMENTE A LA EMPRESA Y TENGA LA AMABILIDAD DE DESTRUIRLO
+https://outlook.cloud.microsoft/mail/id/AAQkAGZjMmE3NzM3LTY5MTItNDI3Yi1hODNiLWFhZDc4MGQxMWZiYQAQAHyJlnb6PksshKeCs5rTAG… 5/5

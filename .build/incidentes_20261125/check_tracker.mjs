@@ -1,0 +1,13 @@
+import {FileBlob,SpreadsheetFile} from '@oai/artifact-tool';
+const p='C:/PROYECTOS/ETL/CNX_BLOQUE1/outputs/incidentes_20261125/DIARCO_Connexa_Seguimiento_Incidencias_20261125.xlsx';
+const w=await SpreadsheetFile.importXlsx(await FileBlob.load(p));
+const s=w.worksheets.getItem('Seguimiento');
+const before=['B5','E5','H5','K5','N5'].map(x=>s.getRange(x).values[0][0]);
+s.getRange('I9').values=[['Cerrado']];
+s.getRange('L9').values=[['Responsable prueba']];
+s.getRange('O9').values=[[new Date('2026-11-26T12:00:00Z')]];
+w.recalculate();
+const after=['B5','E5','H5','K5','N5'].map(x=>s.getRange(x).values[0][0]);
+console.log(JSON.stringify({before,after}));
+if(JSON.stringify(before)!==JSON.stringify([19,19,1,19,19]))throw Error('Resumen inicial inesperado');
+if(JSON.stringify(after)!==JSON.stringify([19,18,1,18,18]))throw Error('Contadores no responden a cambios');

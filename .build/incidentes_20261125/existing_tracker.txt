@@ -1,0 +1,71 @@
+[SHEET] Errores  de usuario 25 rows 8 cols 14 nonempty rows
+1 A:FECHA DEL REPORTE   | B:Usuarios  | C:ERROR REPORTADO  | D:PANTALLA  | E:Nombre del documento  | F:Fecha de solución  | G:Prueba del usuario  | H:Aprobación 
+2 A:18/11/206 | B:Liliana D Americo  | C:Error en articulo 21 en carga masiva de productos  | D:#VALUE! | E:1.6 Pruebas Connexa. Lilianan D´amico .docx
+3 A:2026-11-24 00:00:00 | B:Roxana Frutos  | C:Se genero un pedido de Molfino para dos sucursales Eligiendo el sector de Frescos Congelados y cuando genera el pedido trae todos los productos de proveedor | D:#VALUE! | E:1.7 Formulario_Incidencias_ Roxana Frutos .docx
+4 A:2026-11-19 00:00:00 | B:Romina Garfi | C:Codigo que les pase es el 59776 no aparece en la lista de precios  | D:#VALUE! | E:1.8  buscar codigo dentro de la lista 
+5 A:2026-11-25 00:00:00 | B:Antoni Serrano Lucena | C:Con el usuario de aprobador, Al momento  de crear un alta manual de un artículo no me solicita que tenga una aprobación! El usuario aprobador no debe tener permiso para crear artículo.  | D:#VALUE! | E:1.1 Incidencia de Aprobación de altas.docx
+6 A:2026-11-25 00:00:00 | B:Antoni Serrano Lucena | C:El Código SKU esta conformada por 7 digitos y me permitio crear un sku con 6 digitos.  | D:#VALUE! | E:1.2 Incidencia de Codigos SKU.docx
+7 A:2026-11-25 00:00:00 | B:Antoni Serrano Lucena | C:En el proceso de alta manual de un articulo permitia colocar cualquier cantidad de digitos en el EAN del artículo, y los mensajes de error no es nada claro para los usuarios ya que está codificado tanto el code 400 y code 500. 
+Adicionalmente te exige colocar una despcripcion par | D:#VALUE! | E:1.3 Incidencia de Mensaje de Error EAN.docx
+8 A:2026-11-25 00:00:00 | B:Antoni Serrano Lucena | C:En el proceso de carga por el archivo de excel, se completa informacion logistica que luego en el proceso de aprobacion el sistema connexa no te la muestra, por ejemplo capas por pallet y bultos por capas
+
+Adicionalmente, en el artículo 22142218 en la informacion logistica aparec | D:#VALUE! | E:1.4 Incidencia de Visualizacion logistico Artículo.docx
+9 A:2026-11-25 00:00:00 | B:Antoni Serrano Lucena | C:Al momento de hacer un alta manual de un artículo te permite colocar cualquier valor en el campo de número minimo de dias antes del vencimiento | D:#VALUE! | E:1.5 Incidencia Fecha de Vencimiento.docx
+10 A:2026-11-24 00:00:00 | B:Carlos Hrabina | C:CUANDO QUIERO CONFIRMAR EL DECOMISO ME SALE ESTE ERROR  | D:#VALUE! | E:1.9 CONFIRMAR EL DECOMISO
+11 A:2026-11-18 00:00:00 | B:Sebastián Basconcelo | C:Yahirys, como vimos en mi oficina, cargue dos listas de precios con distintos impuestos, lo que hace que el costo estadístico varíe, pero el sistema no me muestra variación. | D:#VALUE! | E:1.10 variasción de costos estadisticos
+23 A:Articulos 
+24 A:listas de precios 
+25 A:Ordenes de compras 
+[SHEET] proximo evolutivo  23 rows 10 cols 8 nonempty rows
+1 A:N° | B:Compras 
+2 A:1 | B:Se mencionó la posibilidad de incorporar la futura estructura de clusters de sucursales y segmentos de surtido para facilitar la administración de criterios de reposición sobre grupos de artículos y sucursales.
+3 B:
+CONCILIACIÓN DE FACTURAS DE PROVEEDORES EN DIARCO
+4 A:1 | B:El segundo bloque deberá incorporar la estructura impositiva, el costeo, la valorización de movimientos y la conciliación de facturas.
+5 A:2 | B:evitar la modificación retroactiva de órdenes de compra aprobadas y utilizar nuevos documentos para registrar compromisos comerciales adicionales.
+6 A:3 | B:Se mencionaron operaciones en las que el proveedor factura anticipadamente mercadería que será
+entregada en etapas. También se analizaron anticipos de naturaleza financiera. Se identificó la necesidad de distinguir ambos escenarios y mantener el seguimiento de los saldos pendient
+7 B:Logistica
+11 B:Puntos del lanzamiento 
+[SHEET] Peticiones de los referentes  47 rows 9 cols 41 nonempty rows
+1 A:N° | B:Fecha | C:Solicitud  | D:Opción  | E:Modulo  | F:Sector  | G:Usuario  | H:Critico  | I:Cumplido 
+2 A:1 | B:2026-11-12 00:00:00 | C:Frutas y verduras no tiene EAN, para pesables que la carga sea opcionar  | D:Carga masiva  | E:Comprador inteligente/Inventario/Productos  | F:Compras  | G:Darwin | H:Sí 
+3 A:2 | B:2026-11-12 00:00:00 | C:Que se  tome la familia de lo cargado en el excel y no pregunte nuevamente luego  | D:Carga masiva  | E:Comprador inteligente/Inventario/Productos  | F:Compras  | G:Darwin | H:no
+4 A:3 | B:2026-11-12 00:00:00 | C:Los impuestos internos llegan a la lista de precio (impuestos interno), no es critico porque no toca el modulo de precios porque esta en SGM, cuando trabaje este modulo se va a tocar este punto   | D:Carga masiva  | E:Comprador inteligente/Inventario/Productos  | F:Compras  | H:no
+5 A:4 | B:2026-11-12 00:00:00 | C:Como se marca en el sistema que el articulo es pesable, en la planilla hay que colocar un flat puntua de pesable  | D:Carga masiva  | E:Comprador inteligente/Inventario/Productos  | F:Compras  | H:Si
+6 A:5 | B:2026-11-12 00:00:00 | C:Claster, que sea hibrido la clasificación hay que definir que cada sector, y la lista de articulos  | D:Carga masiva  | E:Comprador inteligente/Inventario/Productos  | F:Compras  | H:no
+7 A:6 | B:2026-11-12 00:00:00 | C:Metodo de reposición, regla del surtido, luego del alta puedes editar la reposición. En la revisión de parametros se puede editar este campo  | D:Carga masiva  | E:Comprador inteligente/Inventario/Productos  | F:Compras  | H:no
+8 A:7 | B:2026-11-12 00:00:00 | C:Modulo de preposición mixta, depende de cada articulo local, en compras especiales, depende por sucursal. Para casos especiales se modifica para que entre por compra directa y no por comprador inteligente . Es una excesión  | D:Carga masiva  | E:Comprador inteligente/Inventario/Productos  | F:Compras  | H:no
+9 A:8 | B:2026-11-12 00:00:00 | C:Agregar en la planilla si acepta sobre entrega por % | D:Carga masiva  | E:Comprador inteligente/Inventario/Productos  | F:Compras  | H:no
+10 A:9 | B:2026-11-12 00:00:00 | C:Vida util del producto, agregar un modulo por familia de producto plazo de vida util, control preventivo de vida util  | D:Carga masiva  | E:Comprador inteligente/Inventario/Productos  | F:Compras  | H:si
+11 A:10 | B:2026-11-12 00:00:00 | C:con que vida util restante se recibe el producto en la sucursal  | D:Carga masiva  | E:Comprador inteligente/Inventario/Productos  | F:Compras  | H:si
+12 A:11 | B:2026-11-12 00:00:00 | C:Fecha de ingreso,  control de vencimiento, tome en cuenta la vida útil, agregar control preventivo con una fecha que no sea posterior a la vida util del producto.  | D:Carga masiva  | E:Comprador inteligente/Inventario/Productos  | F:Compras  | H:si
+13 A:12 | B:2026-11-12 00:00:00 | C:Carga masiva de imágenes, con ese EAN de asociación del producto, se debe realizar. Marketing deberia cargar las imágenes para la gestión de la aplicación y poder cargar estas imagines que no son la mismas que se usan para campaña  | D:Carga masiva  | E:Comprador inteligente/Inventario/Productos  | F:Compras  | H:no
+14 A:13 | B:2026-11-12 00:00:00 | C:Para impuestos interno, va en la lista de precios, alerta si hay una diferencia de la lista de precios.  | E:Comprador inteligente/Inventario/Productos  | H:no
+15 A:14 | B:2026-11-12 00:00:00 | C:EL nombre del comprador va en el excel  | E:Comprador inteligente/Inventario/Productos  | H:Si
+16 A:15 | B:2026-11-12 00:00:00 | C:colocar un boton para que te sugiera la  comprar por clasificación de (bultos, camadas)  | E:Comprador inteligente/Inventario/Productos  | H:si 
+17 A:16 | B:2026-11-12 00:00:00 | C:Listas de precio vigentes que no se analizan por 15 días el sistema lo deje ok, pero se venzan luego de esa fecha, si se genero una mejora en el precio el proveedor envíe la lista von el preecio dugerido por el proveedor  | E:Listas de precios/ se puede postegar la lista de precios  | H:no 
+18 A:17 | B:2026-11-12 00:00:00 | C:Nueva lista de precios se cargue hasta que el comprador la habilite, asi pueda demorar una lista  | E:Listas de precios/ se puede postegar la lista de precios  | H:no 
+19 A:18 | B:2026-11-12 00:00:00 | C:Si hay un producto nuevo, tiene que tirar una alerta como un errord de importación  y identifica el articulo  | E:Listas de precios/ se puede postegar la lista de precios  | H:no 
+20 A:19 | B:2026-11-12 00:00:00 | C:hay que agregar al excel cuando se devenga  | E:Listas de precios/ se puede postegar la lista de precios  | H:no 
+21 A:20 | B:2026-11-17 00:00:00 | C:Que se guarden las condiciones de pago del proveedor, pero que se pueda cambiar  | E:Ordenes de compra por proveedor 
+22 A:21 | B:2026-11-17 00:00:00 | C:Asignación de delegado (cuando el comprador y/o aprobador  esta fuera de oficina) con  fecha calendario de fecha asignada, que el delegado tenga durante ese periodo de tiempo asignado a esos proveedores  | E:Ordenes de compra por proveedor 
+23 A:22 | B:2026-11-17 00:00:00 | C:Que exista la figura del delegado para acutorización con los permisos de gerente durante el periodo de tiempo asignado  | E:Ordenes de compra por proveedor 
+24 A:23 | B:2026-11-17 00:00:00 | C:Anulación parcial de articulos en OC (Cancelación por articulo // Cambio de estado manual  "cancelación parcial")  | E:Lista de precios OC Madre 
+25 A:24 | B:2026-11-17 00:00:00 | C:Agregar una columna con los días stock global existente  | E:Lista de precios OC Madre 
+26 A:25 | B:2026-11-17 00:00:00 | C:Agregar una columna con el stock global existente  | E:Lista de precios OC Madre 
+27 A:26 | B:2026-11-17 00:00:00 | C:Nueva versión con Precio// Vigencia//Cantidad | E:OC madre// Crear Orden 
+28 A:27 | B:2026-11-17 00:00:00 | C:Error en la recepcion de la OC, ajuste por diferencia, definición de proceso con  auditoria para esta corrección en el momento.  | E:OC Madre Diarco Barrio 
+29 A:28 | B:2026-11-17 00:00:00 | C:Opción de cambio en los parametros por  proveedor (ya esta por producto)  | E:Producto//Proveedor//clasificación 
+30 A:29 | B:2026-11-17 00:00:00 | C:un filtro por bandera en carga de reposición masiva  | E:Proveedor//Clasificación//comercial//clase de negocio 
+31 A:30 | B:2026-11-17 00:00:00 | C:categoria de productos y colocar un botón para exportar el arbol  | E:Excel de carga de productos 
+32 A:31 | B:2026-11-17 00:00:00 | C:Agregar la descripción corta para que aparesca en la familia (descripción del proveedor, descrición larga, descripción corta)  | E:Excel de carga de productos 
+33 A:32 | B:2026-11-17 00:00:00 | C:agregar una barra en la pantalla de dialogo donde se muestra el error  | E:Excel de carga de productos 
+34 A:33 | B:2026-11-17 00:00:00 | C:agregar la clasificación una columna para agregar este dato  | E:Excel de carga de productos 
+35 A:34 | B:2026-11-17 00:00:00 | C:Agregar una columna para agregar la sobre entrega y que este dato sea en procentajes  | E:Excel de carga de productos 
+36 A:35 | C:completar las observaciones de un SKU y que traiga el resto de los SKU con observaciones  para corregir  | E:Excel de carga de productos 
+37 A:36 | B:2026-11-17 00:00:00 | C:que pida marca, costo,  y la sistematica  | E:Excel de carga de productos 
+38 A:37 | B:2026-11-17 00:00:00 | C:unidad de venta por sucursal  | E:Excel de carga de productos 
+39 A:38 | B:2026-11-17 00:00:00 | C:Pedido minimo en bultos  | E:Excel de carga de productos 
+40 A:39 | B:2026-11-17 00:00:00 | C:No dejar comprar si no cargaste la sistematica,  pero que te deje realizar el alta y luego la sistematica  | E:Excel de carga de productos 
+41 A:40 | B:2026-11-17 00:00:00 | C:No poder hacer la sitematica sin haber terminado el alta | E:Excel de carga de productos 

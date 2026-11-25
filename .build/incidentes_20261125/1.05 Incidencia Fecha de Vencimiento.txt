@@ -1,0 +1,32 @@
+FORMULARIO DE REPORTE DE INCIDENCIAS
+Pruebas de Implementación - Connexa
+Fecha de la prueba:  19-11-2026
+Nombre del responsable de testing: Antoni Serrano
+Aplicación evaluada: ____________________
+Versión de la aplicación: ____________________
+Datos de la incidencia
+Cantidad de dias de vencimiento
+Descripción de la incidencia
+Al momento de hacer un alta manual de un artículo te permite colocar cualquier valor en el campo de número minimo de dias antes del vencimiento
+Pasos para reproducir
+Impacto sobre la operación
+No llevar correctamente el vencimiento de los artículos 
+Observaciones adicionales
+__________________________________________________________________________________________
+__________________________________________________________________________________________
+Validación de corrección
+__________________________________________________________________________________________
+__________________________________________________________________________________________
+Evidencia - Captura 1
+Evidencia - Captura 2
+[TABLA 1]
+Paso | Descripción
+1 | 
+2 | 
+3 | 
+4 | 
+5 | 
+[TABLA 2]
+ /  /  /  /  / 
+[TABLA 3]
+ARA INSERTAR IMAGEN /  /  /  /  /  /  / 

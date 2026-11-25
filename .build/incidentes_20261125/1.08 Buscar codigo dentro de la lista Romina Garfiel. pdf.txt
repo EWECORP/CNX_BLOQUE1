@@ -1,0 +1,108 @@
+25/11/26, 16:57 Bandeja de entrada: Yahirys Moreno - Outlook
+Outlook
+RE: BUSCAR CODIGO DENTRO DE UNA LISTA
+Desde Romina Garfi <rgarfi@diarco.com.ar>
+Fecha Mar 24/11/2026 8:13
+Para Eduardo Ettlin <eettlin@diarco.com.ar>
+CC Matias Ochoa <matias.ochoa@zeetrex.com>; Yahirys Moreno <ymoreno@grupogoldfarb.com.ar>
+eduardo buen dia
+el codigo que les pase es el 59776, no el 57776
+el 59776 es un Sensible PM y SI tiene precio definido
+Romina Garfi
+Departamento de Compras Perfumeria y Limpieza
++54 11 5082-8000 (Interno 110)
+rgarfi@diarco.com.ar
+Av. Circunvalación y Del Tallo
+Villa Celina • Pcia. Bs. As.
+De: Eduardo Ettlin <eettlin@diarco.com.ar>
+Enviado: Jueves, 19 de Noviembre de 2026 14:57
+Para: Romina Garfi <rgarfi@diarco.com.ar>
+CC: Matias Ochoa <matias.ochoa@zeetrex.com>; Yahirys Moreno
+<ymoreno@grupogoldfarb.com.ar>
+Asunto: RE: BUSCAR CODIGO DENTRO DE UNA LISTA
+https://outlook.cloud.microsoft/mail/id/AAQkAGZjMmE3NzM3LTY5MTItNDI3Yi1hODNiLWFhZDc4MGQxMWZiYQAQAC%2BY0KdCThlDrvt6SPm… 1/5
+
+[PAGE]
+
+25/11/26, 16:57 Bandeja de entrada: Yahirys Moreno - Outlook
+Hola Romina.
+Ese artículo si esta activo en el proveedor y si esta activo en las sucursales.
+En SGM nunca tuvo un precio definido, ya que nosotros tomamos lo que estaba escrito en SGM y en esa tabla
+no existe registros de precios para ese artículo.
+Si lo comprabas en SGM debe haber sido por ese famoso tema de los productos sustitutos o algo así.
+En connexa cada artículo tiene que tener su tarifa o precio de compra definido
+En todo caso debes crear una NUEVA VERSIÓN a partir de esa lista y agregar ese artículo puntualmente y te lo
+va a dejar ingresar.
+https://outlook.cloud.microsoft/mail/id/AAQkAGZjMmE3NzM3LTY5MTItNDI3Yi1hODNiLWFhZDc4MGQxMWZiYQAQAC%2BY0KdCThlDrvt6SPm… 2/5
+
+[PAGE]
+
+25/11/26, 16:57 Bandeja de entrada: Yahirys Moreno - Outlook
+De: Matias Ochoa <matias.ochoa@zeetrex.com>
+Enviado: Jueves, 19 de Noviembre de 2026 11:00
+Para: Yahirys Moreno <ymoreno@grupogoldfarb.com.ar>
+CC: Eduardo Ettlin <eettlin@diarco.com.ar>
+Asunto: Re: BUSCAR CODIGO DENTRO DE UNA LISTA
+https://outlook.cloud.microsoft/mail/id/AAQkAGZjMmE3NzM3LTY5MTItNDI3Yi1hODNiLWFhZDc4MGQxMWZiYQAQAC%2BY0KdCThlDrvt6SPm… 3/5
+
+[PAGE]
+
+25/11/26, 16:57 Bandeja de entrada: Yahirys Moreno - Outlook
+nono, porque no se puede modificar el articulo de una lista vigente por eso debe crear una nueva
+version, puede poner copiar la version anterior, y en el apartado de articulos ya le va a aparecer
+crear y ahi puede agregar agregar un articulo manual a la lista y luego aprobarla y usarla como
+vigente
+El jue, 19 nov 2026 a la(s) 10:44 a.m., Yahirys Moreno (ymoreno@grupogoldfarb.com.ar) escribió:
+Hola Matias todavia no puede entrar a modificar los articulos de la lista, la usuaria es Romina Garfi,
+si se deberia actualizar las listas porque me mostro que ese producto en SGM esta desde el 2015 y
+no aparece.
+Saludos.
+Yahirys Moreno
+Proyectos Logísticos
+Gerencia de Sistemas
+ymoreno@grupogoldfarb.com.ar
+Av. Circunvalación y Del Tallo
+Villa Celina • Pcia. Bs. As.
+De: Matias Ochoa <matias.ochoa@zeetrex.com>
+Enviado: jueves, 19 de noviembre de 2026 10:08
+Para: Yahirys Moreno <ymoreno@grupogoldfarb.com.ar>
+Cc: Eduardo Ettlin <eettlin@diarco.com.ar>
+Asunto: Re: BUSCAR CODIGO DENTRO DE UNA LISTA
+si, necesitaba rol de gerente ahi le di, pedile que recargue ctrl shift r
+El jue, 19 nov 2026 a la(s) 10:00 a.m., Yahirys Moreno (ymoreno@grupogoldfarb.com.ar) escribió:
+OK genial Matias otra cosa no tiene el botón de modificar precios, ¿tiene que ver con los
+permisos? Ella quiere poder modificarlos
+Saludos
+Yahirys Moreno
+Proyectos Logísticos
+Gerencia de Sistemas
+ymoreno@grupogoldfarb.com.ar
+Av. Circunvalación y Del Tallo
+Villa Celina • Pcia. Bs. As.
+De: Matias Ochoa <matias.ochoa@zeetrex.com>
+Enviado: jueves, 19 de noviembre de 2026 9:56
+Para: Yahirys Moreno <ymoreno@grupogoldfarb.com.ar>
+Cc: Eduardo Ettlin <eettlin@diarco.com.ar>
+Asunto: Re: BUSCAR CODIGO DENTRO DE UNA LISTA
+Buenas!! esa lista es la que pasamos de sgm y puede haber faltado un articulo o uno que se
+agrego despues de la fecha que las pasamos, si queres podes importar una nueva o crear una
+nueva version agregando ese articulo
+https://outlook.cloud.microsoft/mail/id/AAQkAGZjMmE3NzM3LTY5MTItNDI3Yi1hODNiLWFhZDc4MGQxMWZiYQAQAC%2BY0KdCThlDrvt6SPm… 4/5
+
+[PAGE]
+
+25/11/26, 16:57 Bandeja de entrada: Yahirys Moreno - Outlook
+El jue, 19 nov 2026 a la(s) 9:43 a.m., Yahirys Moreno (ymoreno@grupogoldfarb.com.ar) escribió:
+Hola Eduardo, Romina tiene el inconveniente que no le permite buscar en lista de precios solo
+un SKU para consltar, me das una mano
+De: Romina Garfi <rgarfi@diarco.com.ar>
+Enviado: jueves, 19 de noviembre de 2026 9:41
+Para: Yahirys Moreno <ymoreno@grupogoldfarb.com.ar>
+Asunto: BUSCAR CODIGO DENTRO DE UNA LISTA
+Romina Garfi
+Departamento de Compras Perfumeria y Limpieza
++54 11 5082-8000 (Interno 110)
+rgarfi@diarco.com.ar
+Av. Circunvalación y Del Tallo
+Villa Celina • Pcia. Bs. As.
+https://outlook.cloud.microsoft/mail/id/AAQkAGZjMmE3NzM3LTY5MTItNDI3Yi1hODNiLWFhZDc4MGQxMWZiYQAQAC%2BY0KdCThlDrvt6SPm… 5/5

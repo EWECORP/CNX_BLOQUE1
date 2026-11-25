@@ -1,0 +1,142 @@
+25/11/26, 17:05 Elementos enviados: Yahirys Moreno - Outlook
+Outlook
+RE: Ajustes de stock CONNEXA
+Desde Eduardo Ettlin <eettlin@diarco.com.ar>
+Fecha Mié 25/11/2026 16:57
+Para Yahirys Moreno <ymoreno@grupogoldfarb.com.ar>; Carlos Hrabina <chrabina@diarco.com.ar>
+CC Javier Dafonte <jdafonte@diarco.com.ar>; Stock Martinez <stock038@diarco.com.ar>; Yahirys Moreno
+<ymoreno@grupogoldfarb.com.ar>; Stefano <stefano.mugetti@zeetrex.com>
+<stefano.mugetti@zeetrex.com>
+Yahiris,
+El error dependía de un permiso en la base de datos de SGM de la sucursal que nos otorga Infraestructura
+Diarco.
+Ya quedó aplicado y validado el permiso de EXECUTE sobre el procedimiento Z_GET_NUMERADOR para el
+usuario connexa-api, en la base DiarcoP de la sucursal 38 – Martínez.
+Lo podrían validar.
+Gracias.
+EWE
+De: Yahirys Moreno <ymoreno@grupogoldfarb.com.ar>
+Enviado: Miércoles, 25 de Noviembre de 2026 16:23
+Para: Eduardo Ettlin <eettlin@diarco.com.ar>
+Asunto: RV: Ajustes de stock CONNEXA
+Yahirys Moreno
+Proyectos Logísticos
+Gerencia de Sistemas
+ymoreno@grupogoldfarb.com.ar
+Av. Circunvalación y Del Tallo
+Villa Celina • Pcia. Bs. As.
+De: Carlos Hrabina <chrabina@diarco.com.ar>
+Enviado: martes, 24 de noviembre de 2026 17:29
+Para: Javier Dafonte <jdafonte@diarco.com.ar>; Stock Martinez <stock038@diarco.com.ar>; Yahirys Moreno
+<ymoreno@grupogoldfarb.com.ar>
+Asunto: RE: Ajustes de stock CONNEXA
+CUANDO QUIERO CONFIRMAR EL DECOMISO ME SALE ESTE ERROR
+https://outlook.cloud.microsoft/mail/sentitems/id/AAQkAGZjMmE3NzM3LTY5MTItNDI3Yi1hODNiLWFhZDc4MGQxMWZiYQAQAItFQJUCnUUhuJ… 1/4
+
+[PAGE]
+
+25/11/26, 17:05 Elementos enviados: Yahirys Moreno - Outlook
+Carlos Hrabina
+Gerente - Suc Martinez
+Autoservicio Mayorista Diarco
+TEl.: 1166611513
+chrabina@diarco.com.ar
+De: Javier Dafonte <jdafonte@diarco.com.ar>
+Enviado: martes, 24 de noviembre de 2026 17:25
+Para: Carlos Hrabina <chrabina@diarco.com.ar>; Stock Martinez <stock038@diarco.com.ar>; Yahirys Moreno
+<ymoreno@grupogoldfarb.com.ar>
+Asunto: RE: Ajustes de stock CONNEXA
+Carlos buenas tardes
+Pudieron avanzar con las pruebas, por favor que Patricio nos pase los papeles de trabajo de lo
+actuado. Documentacion Connexa y SGM para hacer los comparativos y ver si fluye.
+Gracias
+Javier
+De: Carlos Hrabina <chrabina@diarco.com.ar>
+Enviado el: jueves, 19 de noviembre de 2026 17:25
+Para: Javier Dafonte <jdafonte@diarco.com.ar>; Stock Martinez <stock038@diarco.com.ar>; Yahirys Moreno
+<ymoreno@grupogoldfarb.com.ar>
+Asunto: RE: Ajustes de stock CONNEXA
+Hola Javier
+mañana tenemos que realizar decomiso y probamos varias opciones como me comentaste
+https://outlook.cloud.microsoft/mail/sentitems/id/AAQkAGZjMmE3NzM3LTY5MTItNDI3Yi1hODNiLWFhZDc4MGQxMWZiYQAQAItFQJUCnUUhuJ… 2/4
+
+[PAGE]
+
+25/11/26, 17:05 Elementos enviados: Yahirys Moreno - Outlook
+Gracias
+Carlos Hrabina
+Gerente - Suc Martinez
+Autoservicio Mayorista Diarco
+TEl.: 1166611513
+chrabina@diarco.com.ar
+De: Javier Dafonte <jdafonte@diarco.com.ar>
+Enviado: jueves, 19 de noviembre de 2026 16:55
+Para: Stock Martinez <stock038@diarco.com.ar>; Yahirys Moreno <ymoreno@grupogoldfarb.com.ar>
+Cc: Carlos Hrabina <chrabina@diarco.com.ar>; Carlos Bayni <cbayni@diarco.com.ar>
+Asunto: RE: Ajustes de stock CONNEXA
+Patricio buenas tardes
+Me decis que cosas no funcionaban correctamente y me confrimas si podemos hacer una prueba
+mañana.
+Gracias
+@Yahirys Moreno
+Javier Dafonte
+Gerente
+Auditoria Interna
+Tel. (011) 5082-8000.
+jdafonte@diarco.com.ar
+Av. Circunvalacion y Del Tallo
+Villa Celina . Pcia. Bs. As.
+De: Stock Martinez <stock038@diarco.com.ar>
+Enviado el: jueves, 19 de noviembre de 2026 12:00
+Para: Javier Dafonte <jdafonte@diarco.com.ar>
+CC: Carlos Hrabina <chrabina@diarco.com.ar>; Carlos Bayni <cbayni@diarco.com.ar>
+Asunto: RE: Ajustes de stock CONNEXA
+Buenos Días Javier, desde el incidente en sistema, no volví a usar conexa para realizar ajustes, porque
+seguía sin funcionar correctamente.
+Saludos
+Patricio Rodríguez
+Stockista
+Suc. Martinez
+11-5197-7645
+stock038@diarco.com.ar
+https://outlook.cloud.microsoft/mail/sentitems/id/AAQkAGZjMmE3NzM3LTY5MTItNDI3Yi1hODNiLWFhZDc4MGQxMWZiYQAQAItFQJUCnUUhuJ… 3/4
+
+[PAGE]
+
+25/11/26, 17:05 Elementos enviados: Yahirys Moreno - Outlook
+Monseñor Larumbe 3378
+Martinez • Pcia. Bs. As. P
+De: Javier Dafonte <jdafonte@diarco.com.ar>
+Enviado: jueves, 19 de noviembre de 2026 11:42
+Para: Stock Martinez <stock038@diarco.com.ar>; Carlos Hrabina <chrabina@diarco.com.ar>
+Asunto: RV: Ajustes de stock CONNEXA
+Patricio buen dia
+Esta usando Connexa para ajustar o decomisar ¿?
+Javier
+De: Javier Dafonte
+Enviado el: miércoles, 18 de noviembre de 2026 13:54
+Para: Stock Martinez <stock038@diarco.com.ar>; Stock Mercado Central <stock001@diarco.com.ar>; Diarco
+Barrio Av. Diaz Velez 4173 <diarco-barrio387@diarco.com.ar>
+CC: Santiago Carignano <scarignano@diarco.com.ar>; Carlos Hrabina <chrabina@diarco.com.ar>; Cecilia
+Camus <ccamus@diarco.com.ar>
+Asunto: Ajustes de stock CONNEXA
+Buenos días
+Estamos relevando el uso del sistema Connexa para la realización de ajustes de stock en las
+sucursales.
+Les solicitamos a los responsables de Stock que nos informen:
+1. Si actualmente están realizando ajustes de stock mediante Connexa.
+2. En caso afirmativo, si han realizado pruebas o ajustes superiores a $300.000 de costo.
+3. En caso de haber realizado dichas pruebas, indicar si el proceso se realizó correctamente y si
+tuvieron alguna dificultad o inconveniente.
+La información es necesaria para relevar el funcionamiento del circuito y validar específicamente el
+tratamiento de los ajustes superiores a $300.000.
+Agradecemos responder indicando sucursal y responsable.
+Saludos.
+Javier Dafonte
+Gerente
+Auditoria Interna
+Tel. (011) 5082-8000.
+jdafonte@diarco.com.ar
+Av. Circunvalacion y Del Tallo
+Villa Celina . Pcia. Bs. As.
+https://outlook.cloud.microsoft/mail/sentitems/id/AAQkAGZjMmE3NzM3LTY5MTItNDI3Yi1hODNiLWFhZDc4MGQxMWZiYQAQAItFQJUCnUUhuJ… 4/4

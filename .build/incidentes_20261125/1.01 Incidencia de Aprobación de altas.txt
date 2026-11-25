@@ -1,0 +1,32 @@
+FORMULARIO DE REPORTE DE INCIDENCIAS
+Pruebas de Implementación - Connexa
+Fecha de la prueba:  19-11-2026
+Nombre del responsable de testing: Antoni Serrano
+Aplicación evaluada: ____________________
+Versión de la aplicación: ____________________
+Datos de la incidencia
+Aprobacion creación de  artículo
+Descripción de la incidencia
+Con el usuario de aprobador, Al momento  de crear un alta manual de un artículo no me solicita que tenga una aprobación! El usuario aprobador no debe tener permiso para crear artículo. 
+Pasos para reproducir
+Impacto sobre la operación
+Artículo creado sin su debida aprobacion  
+Observaciones adicionales
+__________________________________________________________________________________________
+__________________________________________________________________________________________
+Validación de corrección
+__________________________________________________________________________________________
+__________________________________________________________________________________________
+Evidencia - Captura 1
+Evidencia - Captura 2
+[TABLA 1]
+Paso | Descripción
+1 | 
+2 | 
+3 | 
+4 | 
+5 | 
+[TABLA 2]
+ /  /  /  /  / 
+[TABLA 3]
+ARA INSERTAR IMAGEN /  /  /  /  /  /  / 

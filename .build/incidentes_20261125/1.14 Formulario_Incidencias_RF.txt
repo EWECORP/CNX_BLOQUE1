@@ -1,0 +1,47 @@
+FORMULARIO DE REPORTE DE INCIDENCIAS
+Pruebas de Implementación - Connexa
+Fecha de la prueba: _17/11/2026___
+Nombre del responsable de testing: ____Roxana Frutos____
+Aplicación evaluada: _____comprador inteligente____
+Versión de la aplicación: ____________________
+Datos de la incidencia
+Se genero un pedido de Molfino para dos sucursales
+Eligiendo el sector de Frescos Congelados y cuando genera el pedido trae todos los productos de proveedor
+Segundo ejemplo
+En CM sugiere compra y la mismo no corresponde ya que el ultimo ingreso fue hace 20 días y no tuvo rotación. El stock actual es de ese ingreso
+______________________________________________________________________________________________________
+Pasos para reproducer
+Impacto sobre la operación
+No se genra un pedido correcto de mercaderia que es la utilidad seleccionada._______
+__________________________________________________________________________________________
+Observaciones adicionales
+__________________________________________________________________________________________
+__________________________________________________________________________________________
+Validación de corrección
+__________________________________________________________________________________________
+__________________________________________________________________________________________
+Evidencia - Captura 1
+Evidencia - Captura 2
+Datos de la incidencia
+El Shift Q no muestras las fechas correlativas, muestra de manera incorrecta los datos
+______________________________________________________________________________________________________
+Pasos para reproducer
+Impacto sobre la operación
+No sirve la funcionalidad generada.
+__________________________________________________________________________________________
+Evidencia - Captura 1
+[TABLA 1]
+Caso  | Descripción y resultado esperado 
+Ejemplo 1  | En la primera línea, reducir el sugerido a la mitad. El último ingreso fue el 23/10 y existe un pendiente de 32 kg. Por tratarse de un producto perecedero, la sugerencia correcta debe ser 32 kg y no 64 kg. 
+Ejemplo 2  | En CM se sugiere una compra que no corresponde. El último ingreso fue hace 20 días, el artículo no tuvo rotación y el stock actual proviene de ese mismo ingreso. El resultado esperado es que no se genere sugerencia de compra. 
+Ejemplo 3  | Al consultar Shift+Q, las fechas no se muestran en forma correlativa. El resultado esperado es visualizar las fechas ordenadas cronológicamente y sin saltos inconsistentes. 
+Ejemplo 4  | Connexa debe mantener la posición seleccionada para realizar la compra. Ante cualquier modificación, recálculo o actualización, no debe mover ni reordenar las sucursales. 
+[TABLA 2]
+ /  /  /  /  /  / 
+[TABLA 3]
+ /  /  /  /  /  / 
+[TABLA 4]
+Caso  | Descripción y resultado esperado 
+Ejemplo 1  | Parado en la Ventana se apreta Shift Q
+[TABLA 5]
+ /  /  /  /  /  / 

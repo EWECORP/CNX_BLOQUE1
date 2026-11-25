@@ -1,0 +1,34 @@
+FORMULARIO DE REPORTE DE INCIDENCIAS
+Pruebas de Implementación - Connexa
+Fecha de la prueba:  19-11-2026
+Nombre del responsable de testing: Antoni Serrano
+Aplicación evaluada: ____________________
+Versión de la aplicación: ____________________
+Datos de la incidencia
+Mensaje de error codigo EAN
+Descripción de la incidencia
+En el proceso de alta manual de un articulo permitia colocar cualquier cantidad de digitos en el EAN del artículo, y los mensajes de error no es nada claro para los usuarios ya que está codificado tanto el code 400 y code 500. 
+Adicionalmente te exige colocar una despcripcion para el EAN que no tiene sentido.
+Por favor confirmer si el codigo EAN es revisado con alguna base de datos official.. EJemplo GS1
+Pasos para reproducir
+Impacto sobre la operación
+Atraso en las altas de artículos
+Observaciones adicionales
+__________________________________________________________________________________________
+__________________________________________________________________________________________
+Validación de corrección
+__________________________________________________________________________________________
+__________________________________________________________________________________________
+Evidencia - Captura 1
+Evidencia - Captura 2
+[TABLA 1]
+Paso | Descripción
+1 | 
+2 | 
+3 | 
+4 | 
+5 | 
+[TABLA 2]
+ /  /  /  /  / 
+[TABLA 3]
+ARA INSERTAR IMAGEN /  /  /  /  /  /  / 

@@ -1,0 +1,33 @@
+FORMULARIO DE REPORTE DE INCIDENCIAS
+Pruebas de Implementación - Connexa
+Fecha de la prueba:  19-11-2026
+Nombre del responsable de testing: Antoni Serrano
+Aplicación evaluada: ____________________
+Versión de la aplicación: ____________________
+Datos de la incidencia
+Información incomplete en la seccion de logistica
+Descripción de la incidencia
+En el proceso de carga por el archivo de excel, se completa informacion logistica que luego en el proceso de aprobacion el sistema connexa no te la muestra, por ejemplo capas por pallet y bultos por capas
+Adicionalmente, en el artículo 22142218 en la informacion logistica aparece 2 lineas que informa la unidad pero con descipciones distinta
+Pasos para reproducir
+Impacto sobre la operación
+Articulo incompleto
+Observaciones adicionales
+__________________________________________________________________________________________
+__________________________________________________________________________________________
+Validación de corrección
+__________________________________________________________________________________________
+__________________________________________________________________________________________
+Evidencia - Captura 1
+Evidencia - Captura 2
+[TABLA 1]
+Paso | Descripción
+1 | 
+2 | 
+3 | 
+4 | 
+5 | 
+[TABLA 2]
+ /  /  /  /  / 
+[TABLA 3]
+ARA INSERTAR IMAGEN /  /  /  /  /  /  /  /  / 
